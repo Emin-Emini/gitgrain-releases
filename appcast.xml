@@ -3,6 +3,29 @@
     <channel>
         <title>GitGrain</title>
         <item>
+            <title>1.1.4</title>
+            <pubDate>Thu, 05 Nov 2026 12:48:50 +0300</pubDate>
+            <link>https://github.com/Emin-Emini/gitgrain-releases</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## What's new in 1.1.4
+
+**New**
+- **More image shapes.** Export images as Fit, Landscape (16:9), Square, Portrait (4:5) or Story (9:16).
+- **Choose what goes under your name.** When an exported image includes your name, show your email or handle, write your own line, or show nothing.
+- **Heatmap cell shapes.** Pick square, rounded or round boxes for the heatmaps in Settings ▸ Appearance. Exported images follow your choice.
+
+**Improved**
+- **Cards fill the image.** Exported cards are arranged in balanced rows and columns across the whole image, instead of one long stack, and grow to use the space.
+- **Softer cards.** Stats cards have rounder corners, and the three Momentum cards are now the same height.
+
+**Fixed**
+- Contribution Activity no longer spills past the edges of a Story image when the range is longer than a year.
+]]></description>
+            <enclosure url="https://github.com/Emin-Emini/gitgrain-releases/releases/download/v1.1.4/GitGrain.dmg" length="10667520" type="application/octet-stream" sparkle:edSignature="oxoXCEGfsO7W5CZf4a4kKRjWzEG1jkM1re8tutiii49pV9PRt7vrLLBLuomwl6fQor8DU46QrIJ8khg29062AQ=="/>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Wed, 28 Oct 2026 13:15:18 +0300</pubDate>
             <link>https://github.com/Emin-Emini/gitgrain-releases</link>
