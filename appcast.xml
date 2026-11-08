@@ -3,6 +3,29 @@
     <channel>
         <title>GitGrain</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Sun, 08 Nov 2026 14:12:19 +0300</pubDate>
+            <link>https://github.com/Emin-Emini/gitgrain-releases</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## What's new in 1.2.0
+
+**New**
+- **Worklog.** See what you did today, yesterday or this week across all your repositories, on the Dashboard, in its own window (⌥⌘J) and in each repository's Stats, and copy it for a standup, timesheet or invoice.
+- **Meeting notes with Claude.** Turn your Worklog into a short standup or weekly update, choose which repositories it covers, add your plans or blockers, and read it out from a large-type Present view.
+- **File history, compare and restore.** Step back through one file's history in Grain View, compare any two commits or a commit with your working copy, and take back a whole file or just the lines you pick.
+- **Developer Profile, Work Mix and Shipped.** See the shape of your work and every change you landed on the main branch, on the Dashboard and for each repository.
+- **Loose Ends and Recover Lost Work.** Find unpushed branches, old stashes and forgotten worktrees across all your repositories, and get back commits and stashes you thought were gone. Undo now survives a relaunch.
+- **Tidier branches.** Clean Up Branches deletes merged or abandoned branches in bulk, renames them and changes what they track. Branches open in another worktree are marked, and checkouts git would refuse are stopped before they start.
+- **Command palette and Git Command Log.** Run any action by name with ⌘K, and see every git command GitGrain has run with ⌥⌘L.
+
+**Improved**
+- **Commit messages ask why.** Drafting a message with Claude asks what prompted the change instead of guessing at it, and adds your branch's ticket as a Refs: line.
+]]></description>
+            <enclosure url="https://github.com/Emin-Emini/gitgrain-releases/releases/download/v1.2.0/GitGrain.dmg" length="12602368" type="application/octet-stream" sparkle:edSignature="3acKZVEYQENSOWCtadCna2wmImpkLlpVPDKDuJTFZbnDf3+8OZ42wRP0Ft0BtVvXt9/e1oC5cwrqifqX4X3uBQ=="/>
+        </item>
+        <item>
             <title>1.1.4</title>
             <pubDate>Thu, 05 Nov 2026 12:48:50 +0300</pubDate>
             <link>https://github.com/Emin-Emini/gitgrain-releases</link>
