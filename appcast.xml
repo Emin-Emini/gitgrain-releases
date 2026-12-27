@@ -3,6 +3,26 @@
     <channel>
         <title>GitGrain</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Sun, 27 Dec 2026 06:58:33 +0300</pubDate>
+            <link>https://github.com/Emin-Emini/gitgrain-releases</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## What's new in 1.3.0
+
+**New**
+- **Year cards.** Turn your year into a picture to share, from the share button on the Dashboard's year card or **View ▸ Year Cards…**. Pick from four styles, five sets of colors and three shapes: story, square and wide.
+- **Any year you've committed in.** Make a card for this year so far or for an earlier one, then share it, save it or copy it.
+- **Private by default.** Cards never show repository names or email addresses, and your name appears only if you turn it on.
+
+**Improved**
+- **Your year story is open all year.** Watch it and save or share its video any day, instead of waiting for 31 December.
+- **Share Your Year**, at the end of the story, now opens the year cards.
+]]></description>
+            <enclosure url="https://github.com/Emin-Emini/gitgrain-releases/releases/download/v1.3.0/GitGrain.dmg" length="12895232" type="application/octet-stream" sparkle:edSignature="fpNtprPR6qTYmciq6NARQTqjgWu1DV7bTXI9jAVg8N3IsDrsnHUmxn4cayPO7fs3DrcFw7w1pRKWyFKVWDslDg=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Sun, 08 Nov 2026 14:12:19 +0300</pubDate>
             <link>https://github.com/Emin-Emini/gitgrain-releases</link>
